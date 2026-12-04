@@ -12,6 +12,8 @@ resumes/
 *.jpg
 !assets/*.png
 !assets/*.jpg
+!assets/**/*.png
+!assets/**/*.jpg
 *_tid
 .pos_xy
 .boss_monitor_state.json
