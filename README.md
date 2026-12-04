@@ -47,23 +47,38 @@
 
 ## 截图
 
-### 1. 编辑式落地页（初版）
+### 产品页
 
-![编辑式落地页](assets/screenshots/01-编辑式落地页.png)
+| 编辑式落地页（初版） | Apple 风格改版 |
+|---|---|
+| ![编辑式落地页](assets/screenshots/01-编辑式落地页.png) | ![Apple 风格首屏](assets/screenshots/02-Apple风格首屏.png) |
 
-### 2. Apple 风格改版
+| 简历改写前后对比 | 真实数据验证区 |
+|---|---|
+| ![改写前后对比](assets/screenshots/03-改写前后对比.png) | ![真实数据区](assets/screenshots/04-真实数据区.png) |
 
-![Apple 风格首屏](assets/screenshots/02-Apple风格首屏.png)
+### 平台实战截图（真实操作，已打码）
 
-### 3. 简历改写前后对比
+> 下面 4 张是工具在招聘平台上真实运行时的界面：沟通、发简历、附件管理、日期填写。
+> **所有姓名、公司、薪资、联系方式、简历正文均已马赛克处理**，只保留 UI 骨架和流程。
 
-![改写前后对比](assets/screenshots/03-改写前后对比.png)
+**1. 实时沟通** — AI 只做打招呼和发简历，其余留给人：
 
-### 4. 真实数据验证区
+![BOSS实时沟通](assets/screenshots/10-BOSS实时沟通.png)
 
-![真实数据区](assets/screenshots/04-真实数据区.png)
+**2. 简历选择弹窗** — 对应 `docs/04-技术踩坑.md` 里的 PointerEvent 陷阱：
 
-> 所有截图中的具体数字均已脱敏/模糊处理。
+![简历选择弹窗](assets/screenshots/11-简历选择弹窗.png)
+
+**3. 附件简历管理** — 多版本简历上传与同步：
+
+![附件简历管理](assets/screenshots/12-附件简历管理.png)
+
+**4. 日期选择器实战** — JS 改 value 无效，必须真实点击年月日：
+
+![日期选择器实战](assets/screenshots/13-日期选择器实战.png)
+
+> 所有截图中的个人信息与具体数字均已脱敏/马赛克处理。
 
 ---
 
