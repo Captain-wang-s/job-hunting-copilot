@@ -170,7 +170,7 @@ job-hunting-copilot/
 ## 适合谁
 
 **适合**：
-- 3 年以上经验，简历有内容可挖；
+- 一年以上学习/工作经验，简历有内容可挖；
 - 目标岗位明确（风控/数据/增长/策略）；
 - 愿意每天让 AI 助理跑一遍，自己只看结果做决定；
 - 相信「人机协作」比单打独斗高效。
@@ -211,21 +211,16 @@ MIT License。第三方设计资源（ui-ux-pro-max-skill、apple-hig-designer�
 作者自费买了一批转行/进阶网课资料（数据、风控、AI、开发方向）。
 有需要的自取，想交流的进群，项目帮到你的欢迎打赏。
 
-### 历年资源入口
+<table>
+<tr>
+<td align="center" width="25%"><b>历年资源入口</b><br><img src="assets/资源汇总入口.jpg" width="180"></td>
+<td align="center" width="25%"><b>2026 课程清单</b><br><img src="assets/学习资源列表_2026.jpg" width="180"></td>
+<td align="center" width="25%"><b>学习交流群</b><br><img src="assets/学习交流群二维码.jpg" width="180"></td>
+<td align="center" width="25%"><b>打赏</b><br><img src="assets/打赏二维码.jpg" width="180"></td>
+</tr>
+</table>
 
-![资源汇总入口](assets/资源汇总入口.jpg)
-
-### 2026 课程清单（含提取码）
-
-![2026 学习资源列表](assets/学习资源列表_2026.jpg)
-
-### 学习交流群
-
-![学习交流群](assets/学习交流群二维码.jpg)
-
-### 打赏
-
-![打赏](assets/打赏二维码.jpg)
+> 课程清单含网盘提取码（点开大图查看）；群二维码可能过期。详情见 [RESOURCES.md](RESOURCES.md)。
 
 > **说明**：资料为作者个人付费购买整理，仅供学习交流，版权归原作者；
 > 请勿商用或二次售卖。链接/提取码/群二维码可能失效，详情见 [RESOURCES.md](RESOURCES.md)。
