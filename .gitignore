@@ -1,0 +1,20 @@
+# 个人配置与数据（绝不入库）
+src/config.py
+logs/
+output/
+resumes/
+*.pdf
+*.docx
+
+# 浏览器 profile / 登录态
+.chrome_profile/
+*.png
+*.jpg
+*_tid
+.pos_xy
+.boss_monitor_state.json
+
+# Python
+__pycache__/
+*.pyc
+.DS_Store
