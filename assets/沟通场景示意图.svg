@@ -52,7 +52,7 @@
   <rect x="324" y="90" width="852" height="60" fill="#fff"/>
   <text x="344" y="120" font-size="14" font-weight="600" fill="#1D1D1F">李女士</text>
   <text x="410" y="120" font-size="12" fill="#6E6E73">某企业 · HR</text>
-  <text x="344" y="140" font-size="12" fill="#0071E3">风控策略分析师 · 25-40K · 远程</text>
+  <text x="344" y="140" font-size="12" fill="#0071E3">示例岗位 · 25-40K · 远程</text>
 
   <!-- 对话气泡 -->
   <circle cx="352" cy="192" r="16" fill="#B8D4F0"/>

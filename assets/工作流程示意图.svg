@@ -73,6 +73,6 @@
   <rect x="40" y="440" width="920" height="140" rx="12" fill="#fff" stroke="#D2D2D7"/>
   <text x="60" y="470" font-size="14" font-weight="600" fill="#1D1D1F">三条铁律</text>
   <text x="60" y="500" font-size="13" fill="#48484A">① 只做三件事：匹配 + 打招呼 + 发简历　　② 不复述经历、不谈薪资、不问岗位内容</text>
-  <text x="60" y="525" font-size="13" fill="#48484A">③ 外包 / 大小周 / 技术岗 / 信贷贷后 —— 一票否决</text>
+  <text x="60" y="525" font-size="13" fill="#48484A">③ 个人红线（外包 / 大小周 / 职能错位等）—— 命中即跳过</text>
   <text x="60" y="555" font-size="12" fill="#6E6E73">只在工作日 09:30–18:00 低频运行 · 复用你自己已登录的浏览器 · 全部动作可审计</text>
 </svg>
