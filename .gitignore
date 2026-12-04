@@ -6,10 +6,12 @@ resumes/
 *.pdf
 *.docx
 
-# 浏览器 profile / 登录态
+# 浏览器 profile / 登录态（排除 assets/ 下主动公开的图片）
 .chrome_profile/
 *.png
 *.jpg
+!assets/*.png
+!assets/*.jpg
 *_tid
 .pos_xy
 .boss_monitor_state.json

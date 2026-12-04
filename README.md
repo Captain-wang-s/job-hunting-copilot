@@ -70,6 +70,7 @@ python3 src/monitor.py
 | [05-站点设计与产品化.md](docs/05-站点设计与产品化.md) | 落地页改版、字体、配色、第三方设计资源 |
 | [06-数据与转化.md](docs/06-数据与转化.md) | 真实转化数据（已脱敏），怎么算、怎么用 |
 | [07-运营手册.md](docs/07-运营手册.md) | 每天/每周怎么跑，怎么对账 |
+| [RESOURCES.md](RESOURCES.md) | 作者整理的转行网课资料、学习群、打赏 ⭐ |
 | [ATTRIBUTION.md](ATTRIBUTION.md) | 第三方来源、许可证、本项目改动声明 |
 
 ---
