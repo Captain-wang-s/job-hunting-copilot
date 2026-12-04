@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="hdr" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a5fb4"/><stop offset="1" stop-color="#2a7fd4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#F5F5F7"/>
+  <text x="24" y="30" font-size="17" font-weight="600" fill="#1D1D1F">沟通场景示意（界面为绘制，对话内容为虚构示例，无任何真实个人信息）</text>
+
+  <!-- 模拟 BOSS 窗口 -->
+  <rect x="24" y="48" width="1152" height="688" rx="10" fill="#fff" stroke="#D2D2D7"/>
+
+  <!-- 顶部导航 -->
+  <rect x="24" y="48" width="1152" height="42" rx="10" fill="url(#hdr)"/>
+  <text x="40" y="75" font-size="17" font-weight="700" fill="#fff">招聘平台</text>
+  <text x="905" y="75" font-size="13" fill="#fff">在线客服</text>
+  <text x="985" y="75" font-size="13" fill="#fff">消息</text>
+  <text x="1035" y="75" font-size="13" fill="#fff">简历</text>
+  <text x="1095" y="75" font-size="13" fill="#fff">我的</text>
+
+  <!-- 左侧会话列表 -->
+  <rect x="24" y="90" width="300" height="646" fill="#FAFAFC"/>
+  <rect x="38" y="106" width="272" height="32" rx="6" fill="#fff" stroke="#E0E0E5"/>
+  <text x="50" y="127" font-size="12" fill="#9A9AA0">搜索联系人</text>
+  <g font-size="12" fill="#6E6E73">
+    <text x="40" y="165">全部</text><text x="88" y="165">未读</text><text x="136" y="165">新招呼</text><text x="196" y="165">仅沟通</text>
+  </g>
+  <!-- 会话条目（虚构） -->
+  <g>
+    <rect x="24" y="182" width="300" height="72" fill="#EAF4FF"/>
+    <circle cx="58" cy="218" r="20" fill="#B8D4F0"/>
+    <text x="88" y="212" font-size="13" font-weight="600" fill="#1D1D1F">李女士 · 某企业 HR</text>
+    <text x="88" y="234" font-size="12" fill="#6E6E73">您的附件简历已发送</text>
+  </g>
+  <g>
+    <circle cx="58" cy="288" r="20" fill="#E8DCC8"/>
+    <text x="88" y="282" font-size="13" font-weight="600" fill="#1D1D1F">王先生 · 猎头顾问</text>
+    <text x="88" y="304" font-size="12" fill="#6E6E73">在的，方便电话聊吗</text>
+  </g>
+  <g>
+    <circle cx="58" cy="358" r="20" fill="#D8E8D8"/>
+    <text x="88" y="352" font-size="13" font-weight="600" fill="#1D1D1F">张女士 · 某公司招聘</text>
+    <text x="88" y="374" font-size="12" fill="#6E6E73">感谢，已收到</text>
+  </g>
+  <g>
+    <circle cx="58" cy="428" r="20" fill="#E0D8E8"/>
+    <text x="88" y="422" font-size="13" font-weight="600" fill="#1D1D1F">陈先生 · HRBP</text>
+    <text x="88" y="444" font-size="12" fill="#6E6E73">简历已推送部门</text>
+  </g>
+
+  <!-- 右侧聊天区 -->
+  <rect x="324" y="90" width="852" height="60" fill="#fff"/>
+  <text x="344" y="120" font-size="14" font-weight="600" fill="#1D1D1F">李女士</text>
+  <text x="410" y="120" font-size="12" fill="#6E6E73">某企业 · HR</text>
+  <text x="344" y="140" font-size="12" fill="#0071E3">风控策略分析师 · 25-40K · 远程</text>
+
+  <!-- 对话气泡 -->
+  <circle cx="352" cy="192" r="16" fill="#B8D4F0"/>
+  <rect x="378" y="176" width="290" height="34" rx="8" fill="#F0F0F3"/>
+  <text x="390" y="198" font-size="13" fill="#1D1D1F">你好，请问这个岗位还在招吗？</text>
+  <text x="540" y="232" font-size="11" fill="#A0A0A6">10:32</text>
+
+  <circle cx="352" cy="268" r="16" fill="#B8D4F0"/>
+  <rect x="378" y="252" width="200" height="34" rx="8" fill="#F0F0F3"/>
+  <text x="390" y="274" font-size="13" fill="#1D1D1F">在的，方便发简历</text>
+
+  <rect x="620" y="300" width="380" height="34" rx="8" fill="#DCF0FF"/>
+  <text x="640" y="322" font-size="12" fill="#1D1D1F">附件简历 · 已发送</text>
+  <text x="700" y="356" font-size="11" fill="#A0A0A6">对方已查看简历</text>
+
+  <circle cx="352" cy="392" r="16" fill="#B8D4F0"/>
+  <rect x="378" y="376" width="200" height="34" rx="8" fill="#F0F0F3"/>
+  <text x="390" y="398" font-size="13" fill="#1D1D1F">收到，走流程</text>
+
+  <!-- 底部工具栏 -->
+  <rect x="324" y="664" width="852" height="72" fill="#fff" stroke="#E0E0E5"/>
+  <circle cx="352" cy="700" r="14" fill="none" stroke="#9A9AA0"/>
+  <text x="390" y="706" font-size="13" fill="#A0A0A6">输入消息…</text>
+  <rect x="560" y="684" width="76" height="32" rx="16" fill="#F0F0F3"/>
+  <text x="578" y="705" font-size="12" fill="#48484A">发简历</text>
+  <rect x="648" y="684" width="76" height="32" rx="16" fill="#F0F0F3"/>
+  <text x="666" y="705" font-size="12" fill="#48484A">换电话</text>
+  <rect x="726" y="684" width="76" height="32" rx="16" fill="#F0F0F3"/>
+  <text x="742" y="705" font-size="12" fill="#48484A">换微信</text>
+
+  <!-- 注释标注 -->
+  <g>
+    <rect x="24" y="752" width="1152" height="0" fill="none"/>
+    <text x="344" y="648" font-size="12" fill="#0071E3">↑ AI 只做打招呼和发简历，其余（谈薪/面试/offer）留给人</text>
+  </g>
+</svg>
